@@ -246,13 +246,11 @@ http://dns.explouddev.com:80/live/992005733/61992005733/2609.m3u8
 #EXTINF:-1 tvg-id="Discoveryhomehealth.br" tvg-name="Disc. Home & Health SD" tvg-logo="http://beststorage4you.com/logoscanais/DISCOVERYHOME&HEALTH.png" group-title="Canais | Discovery",Disc. Home & Health SD
 http://dns.explouddev.com:80/live/992005733/61992005733/2569.m3u8
 #EXTINF:-1 tvg-id="3Palavrinhas.br" tvg-name="Discovery Channel FHD" tvg-logo="http://beststorage4you.com:80/logoscanais/DISCOVERYCHANNEL.png" group-title="Canais | Discovery",Discovery Channel FHD
-http://dns.explouddev.com:80/live/992005733/61992005733/2577.m3u8
-#EXTINF:-1 tvg-id="Discovery.br" tvg-name="Discovery Channel H265" tvg-logo="http://beststorage4you.com:80/logoscanais/DISCOVERYCHANNEL.png" group-title="Canais | Discovery",Discovery Channel H265
-http://dns.explouddev.com:80/live/992005733/61992005733/2576.m3u8
+http://dns.explouddev.com/live/292330036/5179425/2577.m3u8
 #EXTINF:-1 tvg-id="3Palavrinhas.br" tvg-name="Discovery Channel HD" tvg-logo="http://beststorage4you.com:80/logoscanais/DISCOVERYCHANNEL.png" group-title="Canais | Discovery",Discovery Channel HD
-http://dns.explouddev.com:80/live/992005733/61992005733/2575.m3u8
+http://dns.explouddev.com/live/292330036/5179425/2577.m3u8
 #EXTINF:-1 tvg-id="3Palavrinhas.br" tvg-name="Discovery Channel SD" tvg-logo="http://beststorage4you.com:80/logoscanais/DISCOVERYCHANNEL.png" group-title="Canais | Discovery",Discovery Channel SD
-http://dns.explouddev.com:80/live/992005733/61992005733/2574.m3u8
+http://dns.explouddev.com/live/292330036/5179425/2577.m3u8
 #EXTINF:-1 tvg-id="Discoveryhomehealth.br" tvg-name="Discovery Home & Health FHD" tvg-logo="http://beststorage4you.com/logoscanais/DISCOVERYHOME&HEALTH.png" group-title="Canais | Discovery",Discovery Home & Health FHD
 http://dns.explouddev.com:80/live/992005733/61992005733/2572.m3u8
 #EXTINF:-1 tvg-id="Discoveryhomehealth.br" tvg-name="Discovery Home & Health H265" tvg-logo="http://beststorage4you.com/logoscanais/DISCOVERYHOME&HEALTH.png" group-title="Canais | Discovery",Discovery Home & Health H265
@@ -291,12 +289,14 @@ http://dns.explouddev.com:80/live/992005733/61992005733/2586.m3u8
 http://dns.explouddev.com:80/live/992005733/61992005733/2585.m3u8
 #EXTINF:-1 tvg-id="Disctheater.br" tvg-name="Discovery Theater SD" tvg-logo="http://beststorage4you.com:80/logoscanais/DISCOVERYTHEATER.png" group-title="Canais | Discovery",Discovery Theater SD
 http://dns.explouddev.com:80/live/992005733/61992005733/2584.m3u8
+#EXTINF:-1 tvg-id="Discturbo.br" tvg-name="ATENÇÃO, POR ENQUANTO APENAS OS CANAIS "GLOBO SP" E "DISCOVERY TURBO/CHANNEL" ESTÃO FUNCIONANDO!" tvg-logo="http://beststorage4you.com:80/logoscanais/DISCOVERYTURBO.png" group-title="Canais | Discovery", ATENÇÃO, POR ENQUANTO APENAS OS CANAIS "GLOBO SP" E "DISCOVERY TURBO/CHANNEL" ESTÃO FUNCIONANDO!
+
 #EXTINF:-1 tvg-id="Discturbo.br" tvg-name="Discovery Turbo FHD" tvg-logo="http://beststorage4you.com:80/logoscanais/DISCOVERYTURBO.png" group-title="Canais | Discovery",Discovery Turbo FHD
-http://dns.explouddev.com:80/live/992005733/61992005733/2592.m3u8
+http://dns.explouddev.com/live/292330036/5179425/2592.m3u8
 #EXTINF:-1 tvg-id="Discturbo.br" tvg-name="Discovery Turbo HD" tvg-logo="http://beststorage4you.com:80/logoscanais/DISCOVERYTURBO.png" group-title="Canais | Discovery",Discovery Turbo HD
-http://dns.explouddev.com:80/live/992005733/61992005733/2590.m3u8
+http://dns.explouddev.com/live/292330036/5179425/2592.m3u8
 #EXTINF:-1 tvg-id="Discturbo.br" tvg-name="Discovery Turbo SD" tvg-logo="http://beststorage4you.com:80/logoscanais/DISCOVERYTURBO.png" group-title="Canais | Discovery",Discovery Turbo SD
-http://dns.explouddev.com:80/live/992005733/61992005733/2589.m3u8
+http://dns.explouddev.com/live/292330036/5179425/2592.m3u8
 #EXTINF:-1 tvg-id="Discworld.br" tvg-name="Discovery World FHD" tvg-logo="http://beststorage4you.com:80/logoscanais/DISCOVERYWORLD.png" group-title="Canais | Discovery",Discovery World FHD
 http://dns.explouddev.com:80/live/992005733/61992005733/2597.m3u8
 #EXTINF:-1 tvg-id="Discworld.br" tvg-name="Discovery World H265" tvg-logo="http://beststorage4you.com:80/logoscanais/DISCOVERYWORLD.png" group-title="Canais | Discovery",Discovery World H265
@@ -469,6 +469,17 @@ http://dns.explouddev.com:80/live/992005733/61992005733/2537.m3u8
 http://dns.explouddev.com:80/live/992005733/61992005733/2536.m3u8
 #EXTINF:-1 tvg-id="Globoplaynovelas.br" tvg-name="Globo Play Novelas SD" tvg-logo="http://beststorage4you.com:80/logoscanais/VIVA.png" group-title="Canais | Variedades",Globo Play Novelas SD
 http://dns.explouddev.com:80/live/992005733/61992005733/2535.m3u8
+
+#EXTINF:-1 tvg-id="Globosp.br" tvg-name="Globo SP FHD" tvg-logo="http://beststorage4you.com:80/logoscanais/GLOBO.png" group-title="Canais | Globo Sudeste",Globo SP FHD
+http://dns.explouddev.com/live/292330036/5179425/289881.m3u8
+#EXTINF:-1 tvg-id="Globosp.br" tvg-name="Globo SP H265" tvg-logo="http://beststorage4you.com:80/logoscanais/GLOBO.png" group-title="Canais | Globo Sudeste",Globo SP H265
+http://dns.explouddev.com/live/292330036/5179425/289881.m3u8
+#EXTINF:-1 tvg-id="Globosp.br" tvg-name="Globo SP HD" tvg-logo="http://beststorage4you.com:80/logoscanais/GLOBO.png" group-title="Canais | Globo Sudeste",Globo SP HD
+http://dns.explouddev.com/live/292330036/5179425/289881.m3u8
+#EXTINF:-1 tvg-id="Globosp.br" tvg-name="Globo SP SD" tvg-logo="http://beststorage4you.com:80/logoscanais/GLOBO.png" group-title="Canais | Globo Sudeste",Globo SP SD
+
+
+
 #EXTINF:-1 tvg-id="Globors.br" tvg-name="Globo RBS TV Caxias do Sul FHD" tvg-logo="http://beststorage4you.com:80/logoscanais/GLOBO.png" group-title="Canais | Globo Sul",Globo RBS TV Caxias do Sul FHD
 http://dns.explouddev.com:80/live/992005733/61992005733/2307.m3u8
 #EXTINF:-1 tvg-id="Globors.br" tvg-name="Globo RBS TV Caxias do Sul HD" tvg-logo="http://beststorage4you.com:80/logoscanais/GLOBO.png" group-title="Canais | Globo Sul",Globo RBS TV Caxias do Sul HD
